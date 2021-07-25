@@ -1,1 +1,1 @@
-Welcome to the LearnWebhookTest wiki!
+https://tblabwebhook.azurewebsites.net/api/WebHookHttpTrigger?code=AzpKssMidwNyBIkYxQazO0aZEi4uczaRilEPnxkMKYBGzjpfAhaACw==
